@@ -24,3 +24,5 @@ Kotlin ile yazılmış (`com.dayidevs.type_c_ustasi`), sade ve yerel 2D Android 
 ## Lisans / Not
 
 Bu proje kapalı kaynak dağıtım içindir; kaynak kodun izinsiz kopyalanması, değiştirilmesi veya yeniden dağıtılması yasaktır.
+
+İsteyen olursa projenin kodlarını verebilirim😊
