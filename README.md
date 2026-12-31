@@ -1,4 +1,3 @@
-```markdown
 # Type-C Ustası
 
 Kotlin ile yazılmış (`com.dayidevs.type_c_ustasi`), sade ve yerel 2D Android lehim & modül tamir oyunu. Doğru güç/soket modülünü yuvaya bırak, ısı penceresinde lehimle, silikonla ve onarımın tutup tutmadığını görmek için **TEST** adımını çalıştır.
@@ -32,14 +31,3 @@ Kotlin ile yazılmış (`com.dayidevs.type_c_ustasi`), sade ve yerel 2D Android 
 
 ```bash
 adb install app/build/outputs/apk/debug/app-debug.apk
-
-```
-
-## İndirme (GitHub Releases) ve Pages
-
-* **APK İndir:** En güncel derleme için [GitHub Releases](https://www.google.com/search?q=https://github.com/dayidevs/type-c-ustasi/releases/latest) sayfasındaki APK dosyasını kullan (GitHub Pages statik web dosyaları barındırır; APK'lar doğrudan tarayıcıda çalışmaz).
-* `local.properties`, `.gradle/`, `build/` ve imza anahtarlarını (`.jks` / `.keystore`) Git'e ekleme.
-
-```
-
-```
