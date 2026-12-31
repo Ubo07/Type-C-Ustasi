@@ -4,7 +4,7 @@ Kotlin ile yazılmış (`com.dayidevs.type_c_ustasi`), sade ve yerel 2D Android 
 
 ## İndir (GitHub Releases)
 
-- En güncel APK dosyası **Releases** sekmesindedir: [Type-C Ustası Releases](https://github.com/dayidevs/type-c-ustasi/releases/latest)
+- En güncel APK dosyası **Releases** sekmesindedir: [Type-C Ustası Releases](https://github.com/Ubo07/Type-C-Ustasi/releases/tag/V1)
 - APK'yı telefona indirip kurulum sırasında istenirse **Bilinmeyen kaynaklardan yükle** iznini vererek kurabilirsin.
 
 ## Oynanış Döngüsü
